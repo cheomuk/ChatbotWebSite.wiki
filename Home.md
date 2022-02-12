@@ -9,3 +9,13 @@
 1. Front-End
 
 * useNickName.js
+
+![캡처](https://user-images.githubusercontent.com/84797433/153692166-4191ccca-28b8-4d94-be08-c93cc9e3a951.PNG)
+
+* TopBar & UnderBar
+
+![캡처1](https://user-images.githubusercontent.com/84797433/153692224-ffb46409-5c1e-4bed-831b-6fa3d0cd1534.PNG)
+
+* Socket Client
+
+![캡처2](https://user-images.githubusercontent.com/84797433/153692275-cdcf661d-0ae3-40e9-8c5a-9d85cf3f30f7.PNG)
