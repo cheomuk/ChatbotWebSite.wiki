@@ -34,3 +34,5 @@
 
 ![캡처5](https://user-images.githubusercontent.com/84797433/153692545-9cfd76b2-1f6a-4ad8-9a5d-fb93d2584dc0.PNG)
 ![캡처6](https://user-images.githubusercontent.com/84797433/153692578-adffc275-a64d-4f9b-b179-83d35af9ed1f.PNG)
+>> 오른쪽 상단 사진은 포트 포워딩 후 개방할 스키마의 접근 권한을 설정하는 사진입니다.
+>> 오른쪽 하단 사진은 chatlist.js에서 만든 테이블 옵션이 그대로 적용되어 있는 것을 볼 수 있습니다.
