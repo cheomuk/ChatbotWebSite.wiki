@@ -4,6 +4,10 @@
 
 프로젝트는 크게 Front-End / Back-End / AI Engine 으로 구분됩니다.
 
+> 프로젝트 개형도
+
+![캡처3](https://user-images.githubusercontent.com/84797433/153692354-d999f9a5-ef98-43cc-a917-e5255374d205.PNG)
+
 > 주요 코드 소개
 
 1. Front-End
