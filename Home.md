@@ -50,3 +50,13 @@
 * AI Engine
 
 ![캡처9](https://user-images.githubusercontent.com/84797433/153692821-42bfbcf0-eb2d-4882-83c4-febc8faca0e9.PNG)
+
+<br/>
+
+## 개선해야 할 점
+
+![캡처10](https://user-images.githubusercontent.com/84797433/153692966-63808a54-b32b-4865-af7c-d7aea2777b32.PNG)
+
+## 미구현된 기능들 목록
+
+![캡처11](https://user-images.githubusercontent.com/84797433/153692968-02daf96a-9f6c-4741-b6d8-98e7431b5d46.PNG)
