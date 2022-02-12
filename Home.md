@@ -1,3 +1,11 @@
 2022 겨울 스터디 1조 위키입니다.
 
-이동하시려면 [다음](https://github.com/cheomuk/studyNodeJs/wiki/2022-%EA%B2%A8%EC%9A%B8-%EC%8A%A4%ED%84%B0%EB%94%94-1%EC%A1%B0)을 눌러주세요.
+이번 프로젝트는 딥러닝을 기반으로 AI챗봇 웹사이트를 만들었습니다.
+
+프로젝트는 크게 Front-End / Back-End / AI Engine 으로 구분됩니다.
+
+> 주요 코드 소개
+
+> 1. Front-End
+
+* useNickName.js
