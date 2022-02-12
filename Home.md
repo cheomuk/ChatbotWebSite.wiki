@@ -23,3 +23,14 @@
 * Socket Client
 
 ![캡처2](https://user-images.githubusercontent.com/84797433/153692275-cdcf661d-0ae3-40e9-8c5a-9d85cf3f30f7.PNG)
+
+### 2. Back-End
+
+* Web Socket API
+
+![캡처4](https://user-images.githubusercontent.com/84797433/153692499-c7f4c927-c6ff-48ea-96ab-25725d2922c4.PNG)
+
+* MySQL
+
+![캡처5](https://user-images.githubusercontent.com/84797433/153692545-9cfd76b2-1f6a-4ad8-9a5d-fb93d2584dc0.PNG)
+![캡처6](https://user-images.githubusercontent.com/84797433/153692578-adffc275-a64d-4f9b-b179-83d35af9ed1f.PNG)
