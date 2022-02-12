@@ -6,6 +6,6 @@
 
 > 주요 코드 소개
 
-> 1. Front-End
+1. Front-End
 
-> * useNickName.js
+* useNickName.js
