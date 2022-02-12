@@ -37,4 +37,16 @@
 ▶ 오른쪽 상단 사진은 포트 포워딩 후 개방할 스키마의 접근 권한을 설정하는 사진입니다.  
 ▷ 오른쪽 하단 사진은 chatlist.js에서 만든 테이블 옵션이 그대로 적용되어 있는 것을 볼 수 있습니다.
 <br/>
-###
+### 3. A.I Engine
+
+* 의도 분류 모델
+
+![캡처7](https://user-images.githubusercontent.com/84797433/153692818-b745c0d7-e3bf-4735-aa99-71e63969e474.PNG)
+
+* NER 모델
+
+![캡처8](https://user-images.githubusercontent.com/84797433/153692820-f3a4a3df-8ec3-446f-ba75-3b3941a203cd.PNG)
+
+* AI Engine
+
+![캡처9](https://user-images.githubusercontent.com/84797433/153692821-42bfbcf0-eb2d-4882-83c4-febc8faca0e9.PNG)
