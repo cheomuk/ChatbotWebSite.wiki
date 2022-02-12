@@ -68,7 +68,7 @@
 <br/>
 <br/>
 4. <로그인 기능> 시간이 부족하여 prompt로 닉네임을 받아오는 것으로 대체하게 되었습니다.  
-<br/>
+
 ![캡처10](https://user-images.githubusercontent.com/84797433/153692966-63808a54-b32b-4865-af7c-d7aea2777b32.PNG)
 
 ## 미구현된 기능들 목록
